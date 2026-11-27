@@ -1,0 +1,23 @@
+One Stroke — Game Info (English)
+================================
+
+Title:
+One Stroke — One Unbroken Line, Every Beam Connected
+
+Category:
+Puzzle (Drawing / One-stroke · Brain · Casual · 2D · Single-player · HTML5)
+
+TAGS:
+one stroke, one stroke game, one line puzzle, single stroke puzzle, draw one line, euler path puzzle, connect every line game, free puzzle game online, browser puzzle game, brain teaser, casual drawing game, glowing nodes puzzle, constellation puzzle, light spirit chase game, no download puzzle, html5 puzzle game, online line puzzle, spatial reasoning game, quick puzzle game, free browser puzzle, pipy games
+
+Short Description:
+One Stroke is a free browser puzzle game about drawing: press a glowing node and drag through the constellation, covering every line exactly once without lifting your finger. Sounds simple — until a light spirit starts chasing you along your own trail. Plan your route, keep moving, and finish the stroke before it catches you. Twelve hand-designed one-stroke puzzles, a cosmic nebula world, glowing gem nodes and energy trails — all original art, all playable instantly in your browser.
+
+How to Play:
+The whole game is one rule, stated once: draw every connecting line exactly once, and never draw the same line twice. Start from the golden crown node, drag from node to node through the constellation, and keep going until every beam is lit. You can lift your finger mid-stroke and continue later from the last node you touched, so a puzzle is never a single unbroken sprint — it's a route you plan, then walk.
+
+The twist is the chase. The moment you start drawing, a light spirit leaves the crown and follows your own trail toward your pen tip. It starts a beat behind you, but it gets faster every level, and if it catches your brush you fail. So every puzzle is really a race against the line you just drew: think the route first, then commit, and don't let a wrong turn stall you.
+
+Twelve hand-designed one-stroke puzzles are built to be genuinely solvable — every layout is a real Euler path, from a gentle first constellation up through loops and junctions to a five-point star. You're scored at 120 points per line covered plus a time bonus for finishing fast, and you earn one to three stars based on how quickly you clear it. Your local best, score and star count are saved per level, and finishing enough puzzles steadily unlocks the next.
+
+As a little extra, total score is also quietly tracked as a rank ladder — climb from Cadet all the way up to Field Marshal. The whole thing runs in a cosmic nebula world with glowing gem nodes, cyan energy trails and an original soundtrack, and once you clear a board you can share your score card to nine platforms in one tap. No download, no install — just press the crown and draw.
